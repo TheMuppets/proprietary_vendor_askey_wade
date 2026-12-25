@@ -18,7 +18,6 @@ PRODUCT_COPY_FILES += \
     vendor/askey/wade/proprietary/vendor/etc/bluetooth/bcm43569a2.hcd:$(TARGET_COPY_OUT_VENDOR)/etc/bluetooth/bcm43569a2.hcd \
     vendor/askey/wade/proprietary/vendor/etc/framerate.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/framerate.cfg \
     vendor/askey/wade/proprietary/vendor/etc/init/android.hardware.drm@1.4-service.playready.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.drm@1.4-service.playready.rc \
-    vendor/askey/wade/proprietary/vendor/etc/init/android.hardware.oemlock@1.0-service.droidlogic.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.oemlock@1.0-service.droidlogic.rc \
     vendor/askey/wade/proprietary/vendor/etc/init/android.hardware.security.keymint-service.amlogic.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.security.keymint-service.amlogic.rc \
     vendor/askey/wade/proprietary/vendor/etc/init/hdcp_tx22.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hdcp_tx22.rc \
     vendor/askey/wade/proprietary/vendor/etc/init/init.hbg.remote.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.hbg.remote.rc \
@@ -73,13 +72,11 @@ PRODUCT_PACKAGES += \
     droidlogic-res \
     droidlogic.software.core \
     droidlogic.tv.software.core \
-    android.hardware.oemlock@1.0-service.droidlogic.xml \
     android.hardware.security.keymint-service-no-rkp.amlogic.xml \
     manifest_android.hardware.drm@1.4-service.playready.xml \
     vendor.amlogic.hardware.subtitleserver@1.0.xml \
     hdcp_tx22 \
     android.hardware.drm@1.4-service.playready \
-    android.hardware.oemlock@1.0-service.droidlogic \
     android.hardware.security.keymint-service.amlogic \
     subtitleserver \
     tee-supplicant \
